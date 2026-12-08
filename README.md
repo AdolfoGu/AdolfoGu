@@ -1,17 +1,29 @@
-# Hi, I'm Adolfo Gutiérrez 👋
+<h1 align="center">Hi, I'm Adolfo Gutiérrez 👋</h1>
 
-**Software Engineer · IT Project Manager · AI & Automation · Full-Stack Developer**
+<p align="center">
+  <a href="https://github.com/AdolfoGu">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=2388D9&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Software+Engineer;IT+Project+Manager;AI+%26+Automation;Full-Stack+Developer" alt="Software Engineer | IT Project Manager | AI & Automation | Full-Stack Developer" />
+  </a>
+</p>
 
-Based in León, Guanajuato, Mexico. I build software, explore emerging technologies and turn ideas into practical solutions.
+<p align="center">
+  <a href="https://www.linkedin.com/in/adolfo-guti%C3%A9rrez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://adolfogu.github.io/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/AdolfoGu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+</p>
 
-## About me
+<p align="center"><b>Building practical solutions at the intersection of software, AI and technology management.</b></p>
 
-- Computer Systems Engineering graduate from Universidad de Guanajuato.
-- Experience in software development, technology administration and IT project management.
-- Interested in artificial intelligence, automation, software integration and open-source technologies.
-- Passionate about retro gaming, emulation and personal technology projects.
+## 👨‍💻 About me
 
-## Tech stack
+I'm a Computer Systems Engineering graduate from Universidad de Guanajuato, based in León, Guanajuato, Mexico. My experience spans full-stack development, technology administration and IT project management.
+
+- 🤖 Artificial intelligence, automation and software integration.
+- 🛠️ Web applications, APIs and digital platforms.
+- 📈 Agile collaboration, technology delivery and continuous improvement.
+- 🎮 Retro gaming, emulation and personal technology experiments.
+
+## 🧰 Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -26,21 +38,57 @@ Based in León, Guanajuato, Mexico. I build software, explore emerging technolog
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## What I'm working on
+## 🚀 Focus areas
 
 | Area | Focus |
 | --- | --- |
-| AI & automation | Practical AI applications, workflow optimization and integrations |
+| AI & automation | Practical AI solutions, workflow optimization and integrations |
 | Full-stack development | Web applications, APIs and digital platforms |
-| Retro gaming | Tools, usability improvements and preservation-oriented experiments |
 | IT project management | Technology delivery, agile collaboration and continuous improvement |
+| Retro gaming | Tools, usability improvements and preservation-oriented experiments |
 
-## GitHub activity
+## 📌 Featured public project
 
-[![GitHub profile](https://img.shields.io/badge/GitHub-AdolfoGu-181717?style=flat-square&logo=github)](https://github.com/AdolfoGu)
+<p align="center">
+  <a href="https://github.com/AdolfoGu/AdolfoGu.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=AdolfoGu&amp;repo=AdolfoGu.github.io&amp;theme=github_dark&amp;hide_border=true" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=AdolfoGu&amp;repo=AdolfoGu.github.io&amp;theme=default&amp;hide_border=true" alt="Personal portfolio repository" />
+    </picture>
+  </a>
+</p>
 
-[Explore my public repositories](https://github.com/AdolfoGu?tab=repositories)
+**[Personal portfolio website](https://adolfogu.github.io/)** — a web portfolio presenting my professional background and technical skills. [Source code](https://github.com/AdolfoGu/AdolfoGu.github.io).
+
+[Explore all public repositories](https://github.com/AdolfoGu?tab=repositories)
+
+## 📊 GitHub statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AdolfoGu&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AdolfoGu&amp;show_icons=true&amp;theme=default&amp;hide_border=true" alt="GitHub public statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AdolfoGu&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" />
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdolfoGu&amp;layout=compact&amp;theme=default&amp;hide_border=true" alt="Languages in public repositories" />
+  </picture>
+</p>
+
+<sub>Language statistics reflect public repository code, not proficiency or private work. Cards are generated by an external service and may occasionally be unavailable.</sub>
+
+## 🐍 Contribution activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/output/snake.svg" />
+    <img alt="Animated GitHub contribution calendar" src="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/output/snake.svg" />
+  </picture>
+</p>
+
+<sub>The animation is generated daily by GitHub Actions after the first successful run. See my <a href="https://github.com/AdolfoGu">native contribution calendar</a> for the source activity.</sub>
 
 ---
 
-*Always learning, building and exploring new ways to solve problems with technology.*
+<p align="center"><i>Always learning, building and exploring new ways to solve problems with technology.</i></p>
