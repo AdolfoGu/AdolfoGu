@@ -1,0 +1,36 @@
+name: Profile statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 12 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-statistics.yml'
+      - 'scripts/generate_profile_cards.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate SVG cards from GitHub public API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_profile_cards.py
+      - name: Publish cards to profile-stats branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: profile-stats
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
