@@ -50,35 +50,19 @@ I'm a Computer Systems Engineering graduate from Universidad de Guanajuato, base
 ## 📌 Featured public projects
 
 <p align="center">
-  <a href="https://github.com/AdolfoGu/AdolfoGu.github.io">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/profile-stats/portfolio-dark.svg" />
-      <img src="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/profile-stats/portfolio-light.svg" alt="Personal portfolio repository" />
-    </picture>
-  </a>
+  <a href="https://github.com/AdolfoGu/AdolfoGu.github.io"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/portfolio-dark.svg" />
+    <img width="48%" src="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/portfolio-light.svg" alt="Personal portfolio — Professional experience, technical skills and selected software projects." />
+  </picture></a>
+  <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/skylanders-dark.svg" />
+    <img width="48%" src="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/skylanders-light.svg" alt="Skylanders Collection Manager — Local-first inventory, NFC identification and cross-platform SAV backups." />
+  </picture></a>
 </p>
-
-**[Personal portfolio website](https://adolfogu.github.io/)** — a web portfolio presenting my professional background and technical skills. [Source code](https://github.com/AdolfoGu/AdolfoGu.github.io).
-
-### Skylanders Collection Manager
 
 <p align="center">
-  <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager">
-    <img src="https://raw.githubusercontent.com/AdolfoGu/Skylanders-Collection-Manager/main/docs/screenshots/logo.svg" width="88" alt="Skylanders Collection Manager — ATLAS" />
-  </a>
+  <a href="https://adolfogu.github.io/">Live portfolio</a> · <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0">Skylanders downloads</a> · <a href="https://github.com/AdolfoGu?tab=repositories">All public repositories</a>
 </p>
-
-**[Skylanders Collection Manager](https://github.com/AdolfoGu/Skylanders-Collection-Manager)** — a local-first collection manager for Windows and Android, featuring NFC identification on compatible devices, inventory tracking, collection statistics, customizable profiles and manual SAV transfers. Built with Rust, Axum, SQLite, Docker and native Android integration.
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
-[![v1.0.0](https://img.shields.io/badge/release-v1.0.0-6551b9?style=flat-square)](https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0)
-
-[Source code](https://github.com/AdolfoGu/Skylanders-Collection-Manager) · [Windows and Android downloads](https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0)
-
-[Explore all public repositories](https://github.com/AdolfoGu?tab=repositories)
 
 ## 📊 GitHub statistics
 
