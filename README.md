@@ -47,7 +47,7 @@ I'm a Computer Systems Engineering graduate from Universidad de Guanajuato, base
 | IT project management | Technology delivery, agile collaboration and continuous improvement |
 | Retro gaming | Tools, usability improvements and preservation-oriented experiments |
 
-## 📌 Featured public project
+## 📌 Featured public projects
 
 <p align="center">
   <a href="https://github.com/AdolfoGu/AdolfoGu.github.io">
@@ -59,6 +59,24 @@ I'm a Computer Systems Engineering graduate from Universidad de Guanajuato, base
 </p>
 
 **[Personal portfolio website](https://adolfogu.github.io/)** — a web portfolio presenting my professional background and technical skills. [Source code](https://github.com/AdolfoGu/AdolfoGu.github.io).
+
+### Skylanders Collection Manager
+
+<p align="center">
+  <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager">
+    <img src="https://raw.githubusercontent.com/AdolfoGu/Skylanders-Collection-Manager/main/docs/screenshots/logo.svg" width="88" alt="Skylanders Collection Manager — ATLAS" />
+  </a>
+</p>
+
+**[Skylanders Collection Manager](https://github.com/AdolfoGu/Skylanders-Collection-Manager)** — a local-first collection manager for Windows and Android, featuring NFC identification on compatible devices, inventory tracking, collection statistics, customizable profiles and manual SAV transfers. Built with Rust, Axum, SQLite, Docker and native Android integration.
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+[![v1.0.0](https://img.shields.io/badge/release-v1.0.0-6551b9?style=flat-square)](https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0)
+
+[Source code](https://github.com/AdolfoGu/Skylanders-Collection-Manager) · [Windows and Android downloads](https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0)
 
 [Explore all public repositories](https://github.com/AdolfoGu?tab=repositories)
 
