@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="216" viewBox="0 0 440 216" role="img" aria-label="WESPORTS — Self-hosted business management with inventory, POS, cash and credit.">
+<rect x=".5" y=".5" width="439" height="215" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="20" y="20" width="48" height="48" rx="12" fill="#e4edff"/>
+<g transform="translate(26 25) scale(1.5)" fill="none" stroke="#164cc4" stroke-width="1.8" stroke-linejoin="round"><path d="M3 3h2l3 13h13 M6 7h16l-2 6H8"/><circle cx="10" cy="20" r="1.5"/><circle cx="19" cy="20" r="1.5"/></g>
+<text x="82" y="33" fill="#164cc4" font-size="10" font-weight="700" letter-spacing="1">WEB · EXPERIENCE EDITION</text>
+<text x="82" y="57" fill="#24292f" font-size="19" font-weight="700" >WESPORTS</text>
+<text x="20" y="94" fill="#57606a" font-size="14" font-weight="400" >Self-hosted business management with</text>
+<text x="20" y="115" fill="#57606a" font-size="14" font-weight="400" >inventory, POS, cash and credit.</text>
+<rect x="20" y="141" width="65" height="25" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="52.5" y="158" fill="#24292f" font-size="12" font-weight="600" text-anchor="middle">Node.js</text><rect x="92" y="141" width="92" height="25" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="138" y="158" fill="#24292f" font-size="12" font-weight="600" text-anchor="middle">PostgreSQL</text><rect x="191" y="141" width="65" height="25" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="223.5" y="158" fill="#24292f" font-size="12" font-weight="600" text-anchor="middle">Docker</text><rect x="263" y="141" width="66" height="25" rx="6" fill="#f6f8fa" stroke="#d0d7de"/><text x="296" y="158" fill="#24292f" font-size="12" font-weight="600" text-anchor="middle">v2.4.0</text>
+<path d="M20 180H420" stroke="#d0d7de"/>
+<text x="20" y="201" fill="#164cc4" font-size="12" font-weight="600" >View repository</text>
+<path d="M402 195h13m-5-5 5 5-5 5" stroke="#164cc4" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
