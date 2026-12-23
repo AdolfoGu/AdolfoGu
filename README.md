@@ -65,10 +65,14 @@ I'm a Computer Systems Engineering graduate from Universidad de Guanajuato, base
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/olocoons-dark.svg" />
     <img width="48%" src="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/olocoons-light.svg" alt="Olocoons Collection Manager — Offline Android catalog of 149 classic collectibles, visual checklists and local SAV backups." />
   </picture></a>
+  <a href="https://github.com/AdolfoGu/WESPORTS"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/wesports-dark.svg" />
+    <img width="48%" src="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/wesports-light.svg" alt="WESPORTS — Self-hosted business management with inventory, POS, cash and credit." />
+  </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://adolfogu.github.io/">Live portfolio</a> · <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0">Skylanders downloads</a> · <a href="https://github.com/AdolfoGu/Olocoons-Collection-Manager/releases/tag/v1.0.0">Olocoons downloads</a> · <a href="https://github.com/AdolfoGu?tab=repositories">All public repositories</a>
+  <a href="https://adolfogu.github.io/">Live portfolio</a> · <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0">Skylanders downloads</a> · <a href="https://github.com/AdolfoGu/Olocoons-Collection-Manager/releases/tag/v1.0.0">Olocoons downloads</a> · <a href="https://github.com/AdolfoGu/WESPORTS/releases/tag/v2.4.0">WESPORTS downloads</a> · <a href="https://github.com/AdolfoGu?tab=repositories">All public repositories</a>
 </p>
 
 ## 📊 GitHub statistics
