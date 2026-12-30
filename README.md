@@ -72,7 +72,14 @@ I'm a Computer Systems Engineering graduate from Universidad de Guanajuato, base
 </p>
 
 <p align="center">
-  <a href="https://adolfogu.github.io/">Live portfolio</a> · <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0">Skylanders downloads</a> · <a href="https://github.com/AdolfoGu/Olocoons-Collection-Manager/releases/tag/v1.0.0">Olocoons downloads</a> · <a href="https://github.com/AdolfoGu/WESPORTS/releases/tag/v2.4.0">WESPORTS downloads</a> · <a href="https://github.com/AdolfoGu?tab=repositories">All public repositories</a>
+  <a href="https://github.com/AdolfoGu/Gallery-RS"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/lumen-dark.svg" />
+    <img width="48%" src="https://raw.githubusercontent.com/AdolfoGu/AdolfoGu/main/assets/projects/lumen-light.svg" alt="LUMEN — Privacy-first Android gallery with a Rust core, local photo editing and smart organization." />
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://adolfogu.github.io/">Live portfolio</a> · <a href="https://github.com/AdolfoGu/Skylanders-Collection-Manager/releases/tag/v1.0.0">Skylanders downloads</a> · <a href="https://github.com/AdolfoGu/Olocoons-Collection-Manager/releases/tag/v1.0.0">Olocoons downloads</a> · <a href="https://github.com/AdolfoGu/WESPORTS/releases/tag/v2.4.0">WESPORTS downloads</a> · <a href="https://github.com/AdolfoGu/Gallery-RS/releases/tag/v1.0.0">LUMEN downloads</a> · <a href="https://github.com/AdolfoGu?tab=repositories">All public repositories</a>
 </p>
 
 ## 📊 GitHub statistics
