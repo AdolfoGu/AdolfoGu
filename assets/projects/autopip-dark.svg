@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="216" viewBox="0 0 440 216" role="img" aria-label="YouTube AutoPiP — Native picture-in-picture for Brave with automatic tab switching and optional window minimization.">
+<rect x=".5" y=".5" width="439" height="215" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="20" y="20" width="48" height="48" rx="12" fill="#43232e"/>
+<g transform="translate(28 28) scale(1.33)" fill="none" stroke="#fda4af" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="3" width="26" height="21" rx="3"/><rect x="15" y="13" width="11" height="9" rx="1.5"/><path d="M8 9l5 3-5 3z" fill="#fda4af" stroke="none"/></g>
+<text x="82" y="33" fill="#fda4af" font-size="10" font-weight="700" letter-spacing="1">BRAVE · BROWSER EXTENSION</text>
+<text x="82" y="57" fill="#f0f6fc" font-size="19" font-weight="700" >YouTube AutoPiP</text>
+<text x="20" y="94" fill="#9ba7b4" font-size="14" font-weight="400" >Keep YouTube videos in native PiP with</text>
+<text x="20" y="115" fill="#9ba7b4" font-size="14" font-weight="400" >auto tab switching and opt-in minimize.</text>
+<rect x="20" y="141" width="88" height="25" rx="6" fill="#161b22" stroke="#30363d"/><text x="64" y="158" fill="#f0f6fc" font-size="12" font-weight="600" text-anchor="middle">JavaScript</text><rect x="115" y="141" width="98" height="25" rx="6" fill="#161b22" stroke="#30363d"/><text x="164" y="158" fill="#f0f6fc" font-size="12" font-weight="600" text-anchor="middle">Manifest V3</text><rect x="220" y="141" width="64" height="25" rx="6" fill="#161b22" stroke="#30363d"/><text x="252" y="158" fill="#f0f6fc" font-size="12" font-weight="600" text-anchor="middle">Brave</text><rect x="291" y="141" width="66" height="25" rx="6" fill="#161b22" stroke="#30363d"/><text x="324" y="158" fill="#f0f6fc" font-size="12" font-weight="600" text-anchor="middle">v1.0.0</text>
+<path d="M20 180H420" stroke="#30363d"/>
+<text x="20" y="201" fill="#fda4af" font-size="12" font-weight="600" >View repository</text>
+<path d="M402 195h13m-5-5 5 5-5 5" stroke="#fda4af" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
